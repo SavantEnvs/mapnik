@@ -1,0 +1,1 @@
+{"type":"Topology","transform":{"scale":[1,1],"translate":[0,0]},"objects":{"o":{"type":"GeometryCollection","geometries":[{"type":"Polygon","arcs":[[0]],"properties":{"n":"a"}},{"type":"LineString","arcs":[0]},{"type":"MultiPoint","coordinates":[[1,2]]}]}},"arcs":[[[0,0],[10,0],[0,10],[-10,-10]]]}

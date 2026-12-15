@@ -1,0 +1,1 @@
+not ([mapnik::geometry_type] = polygon) and [area] <= -1.5e3 or [pop] != 3

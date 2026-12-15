@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Map srs="epsg:4326" background-color="steelblue">
+<Style name="s" filter-mode="first"><Rule><Filter>[n] = 'a'</Filter><PolygonSymbolizer fill="#f00" /><LineSymbolizer stroke="rgba(0,0,0,0.5)" stroke-width="2" stroke-dasharray="2,1"/></Rule>
+<Rule><ElseFilter/><MarkersSymbolizer width="5" transform="rotate(30)"/><TextSymbolizer face-name="DejaVu Sans Book" size="10">[n]</TextSymbolizer></Rule></Style>
+<Layer name="l" srs="epsg:4326"><StyleName>s</StyleName><Datasource><Parameter name="type">csv</Parameter><Parameter name="inline">wkt,n
+"POLYGON((0 0,10 0,10 10,0 0))",a
+"POINT(5 5)",b
+</Parameter></Datasource></Layer></Map>

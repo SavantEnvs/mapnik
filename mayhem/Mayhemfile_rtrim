@@ -1,0 +1,9 @@
+project: savantenvs/mapnik
+target: rtrim
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_rtrim
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/rtrim/testsuite

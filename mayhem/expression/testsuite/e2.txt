@@ -1,0 +1,1 @@
+[name].replace('a','b') + ' ' + pow([area],2) * @zoom % 3

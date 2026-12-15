@@ -1,0 +1,6 @@
+# Keep local build outputs of mayhem/build.sh out of the build context.
+mayhem/build-fuzz/
+mayhem/out/
+**/*.o
+.DS_Store
+*.swp

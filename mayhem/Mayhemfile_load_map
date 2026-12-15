@@ -1,0 +1,9 @@
+project: savantenvs/mapnik
+target: load_map
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_load_map
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/load_map/testsuite

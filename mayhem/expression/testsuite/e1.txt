@@ -1,0 +1,1 @@
+[pop] > 100 and ([name] = 'x' or [name].match('^Z.*'))
